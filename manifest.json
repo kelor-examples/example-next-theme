@@ -19,14 +19,12 @@
     {
       "targetFile": "src/app/providers.tsx",
       "placeholder": "// kelor:imports",
-      "value": "import { ThemeProvider } from \"@/components/theme-provider\";",
-      "mode": "append"
+      "value": "import { ThemeProvider } from \"@/components/theme-provider\";"
     },
     {
       "targetFile": "src/app/providers.tsx",
       "placeholder": "// kelor:wrappers",
-      "value": "ThemeProvider,",
-      "mode": "append"
+      "value": "ThemeProvider,"
     }
   ]
 }
